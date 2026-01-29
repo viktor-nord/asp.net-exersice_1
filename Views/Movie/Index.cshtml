@@ -1,0 +1,18 @@
+﻿@model List<asp.net_exercise_1.Models.MovieViewModel>
+
+<div class="text-center">
+    <h1>Welcome</h1>
+    <div class="container p-4">
+        <div class="row p-4">
+            @foreach (var movie in Model)
+            {
+                <div class="col-4">
+                    <img alt="no img :(" src=@movie.Image />
+                    <p>Title: @movie.Title</p>
+                    <p>Made by: @movie.Director</p>
+                    <p>Year: @movie.Year</p>
+                </div>
+            }
+        </div>
+    </div>
+</div>
